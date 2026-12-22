@@ -1,0 +1,15 @@
+{
+  "config":
+  {
+    "name": "SearchEngine",
+    "version": "1.0",
+    "max_responses": 5
+  },
+
+  "files":
+  [
+    "resources/file_001.txt",
+    "resources/file_002.txt",
+    "resources/file_003.txt"
+  ]
+}
